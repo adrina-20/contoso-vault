@@ -15,3 +15,18 @@ for character in message:
         ciphertext += character
 
 print("Ciphertext:", ciphertext)
+
+plaintext: str = ""
+
+for character in ciphertext:
+    if "A" <= character <= "Z":
+        shifted = ord(character) - key
+        if shifted < ord("A"):
+            shifted += ALPHABET_SIZE
+        plaintext += chr(shifted)
+    else:
+        plaintext += character
+
+print("Plaintext:", plaintext)
+
+assert plaintext == message

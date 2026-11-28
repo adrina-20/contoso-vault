@@ -1,1 +1,2 @@
+ALPHABET_SIZE: int = 26 
 

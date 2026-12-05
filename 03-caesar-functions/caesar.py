@@ -27,3 +27,13 @@ def shift_char(character: str, key: int) -> str:
         shifted_character = character
 
     return shifted_character
+
+#add encryption 
+def encrypt(message: str, key: int) -> str:
+    ciphertext: str = ""
+    character: str
+
+    for character in message:
+        ciphertext += shift_char(character, key)
+
+    return ciphertext

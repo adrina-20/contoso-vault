@@ -42,3 +42,16 @@ def encrypt(message: str, key: int) -> str:
 #add decryption 
 def decrypt(ciphertext: str, key: int) -> str:
     return encrypt(ciphertext, -key)
+
+
+#main program 
+message: str = input("Message: ")
+key: int = int(input("Key: "))
+
+ciphertext: str = encrypt(message, key)
+print("Ciphertext:", ciphertext)
+
+plaintext: str = decrypt(ciphertext, key)
+print("Plaintext:", plaintext)
+
+assert plaintext == message

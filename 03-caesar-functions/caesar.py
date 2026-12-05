@@ -1,1 +1,29 @@
+ALPHABET_SIZE: int = 26
 
+def shift_char(character: str, key: int) -> str:
+    if "A" <= character <= "Z":
+        shifted: int = ord(character) + key
+
+        if shifted > ord("Z"):
+            shifted -= ALPHABET_SIZE
+
+        if shifted < ord("A"):
+            shifted += ALPHABET_SIZE
+
+        shifted_character: str = chr(shifted)
+
+    elif "a" <= character <= "z":
+        shifted = ord(character) + key
+
+        if shifted > ord("z"):
+            shifted -= ALPHABET_SIZE
+
+        if shifted < ord("a"):
+            shifted += ALPHABET_SIZE
+
+        shifted_character = chr(shifted)
+
+    else:
+        shifted_character = character
+
+    return shifted_character

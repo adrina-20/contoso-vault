@@ -37,3 +37,8 @@ def encrypt(message: str, key: int) -> str:
         ciphertext += shift_char(character, key)
 
     return ciphertext
+
+
+#add decryption 
+def decrypt(ciphertext: str, key: int) -> str:
+    return encrypt(ciphertext, -key)
